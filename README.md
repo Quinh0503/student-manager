@@ -59,9 +59,8 @@ student-manager/
 
 ## Ảnh chụp kết quả
 
-```md
 ![Menu Sinh viên](screenshots/admin-menu.png)
 ![Form nhập sinh viên](screenshots/student-form.png)
 ![Danh sách sinh viên](screenshots/frontend-table.png)
 ![Thông tin chi tiết sinh viên](screenshots/student-detail.png)
-```
+
